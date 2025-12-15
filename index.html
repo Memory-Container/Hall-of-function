@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="background">
+            <button id="test15" onclick="background()">
+                Change Background
+            </button>
+        </div>
+        <div class="notification " id="fade">
+            This is a simple notification
+        </div>
+        <div class="notification" id="blur">
+            This is a simple notification
+        </div>
+        <div class="testContainer">
+            <div class="test">
+                <button id="test1" onclick="createNotif('fade')">
+                    Create a notification
+                </button>
+            </div>
+            <div class="test">
+                <button id="test2" onclick="createNotif('blur')">
+                    Create a blur notification
+                </button>
+            </div>
+            <div class="test">
+                <button id="test3" onclick="changeContent()">
+                    Change the below text
+                </button>
+                <div class="textContainer">
+                    <div id="element">
+                        Sample Text
+                    </div>
+                </div>
+            </div>
+            <div class="test">
+                <button id="test4" onclick="changeColor()">
+                    Color the below text
+                </button>
+                <div class="textContainer">
+                    <h2 class="title">Heading 1</h2>
+                    <h2 class="title">Heading 2</h2>
+                    <h2 class="title">Heading 3</h2>
+                    <h2 class="title">Heading 4</h2>
+                    
+                    <h2 class="title-2">Heading 5</h2>
+                    <h2 class="title-2">Heading 6</h2>
+                </div>
+            </div>
+            <div class="test">
+                <button id="test5" onclick="clickMe()">
+                    Click me
+                </button>
+            </div>
+            <div class="test">
+                <button id="test6" onclick="sevenClick()">
+                    Start Seven Boom
+                </button>
+                <div class="textContainer">
+                    <div style="font-size: 26px; display: flex; align-items: center; text-align: center;">
+                        [<input style="white-space:nowrap;" id="sevenInput">]                       
+                    </div>
+                    <div id="sevenBoom" >
+                        &nbsp;
+                    </div>
+                </div>
+            </div>
+            <div class="test">
+                <button id="test7" onclick="arrayClick()">
+                    Start Array Frequency
+                </button>
+                <div class="textContainer">
+                    <div style="font-size: 26px; display: flex; align-items: center; text-align: center;">
+                        [<input style="white-space:nowrap;" id="arrayInput">]                       
+                    </div>
+                    <div id="objectResult" >
+                        &nbsp;
+                    </div>
+                </div>
+            </div>
+            <div class="test">
+                <button id="test8" onclick="disariumClick()">
+                    Start Disarium Check
+                </button>
+                <div class="textContainer">
+                    <div style="font-size: 26px; display: flex; align-items: center; text-align: center;">
+                        [<input style="white-space:nowrap;" type="number" id="disariumInput">]                       
+                    </div>
+                    <div id="disariumResult" >
+                        &nbsp;
+                    </div>
+                </div>
+            </div>
+            <div class="test">
+                <button id="test9" onclick="swapClick()">
+                    Start Double Swap
+                </button>
+                <div class="textContainer">
+                    <div style="font-size: 26px; display: flex; align-items: center; text-align: center;">
+                        [<input style="white-space:nowrap;" id="swapInput">]                       
+                    </div>
+                    <div id="swapResult" >
+                        &nbsp;
+                    </div>
+                </div>
+            </div>
+            <div class="test">
+                <button id="test10" onclick="pronicClick()">
+                    Start Pronic Check
+                </button>
+                <div class="textContainer">
+                    <div style="font-size: 26px; display: flex; align-items: center; text-align: center;">
+                        [<input style="white-space:nowrap;" type="number" id="pronicInput">]                       
+                    </div>
+                    <div id="pronicResult" >
+                        &nbsp;
+                    </div>
+                </div>
+            </div>
+            <div class="test">
+                <button id="test11" onclick="camelClick()">
+                    Start camelCase
+                </button>
+                <div class="textContainer">
+                    <div style="font-size: 26px; display: flex; align-items: center; text-align: center;">
+                        [<input style="white-space:nowrap;" id="camelInput">]                       
+                    </div>
+                    <div id="camelResult" >
+                        &nbsp;
+                    </div>
+                </div>
+            </div>
+            <div class="test">
+                <button id="test12" onclick="repeatClick()">
+                    Start Repeat
+                </button>
+                <div class="textContainer">
+                    <div style="font-size: 26px; display: flex; align-items: center; text-align: center;">
+                        [<input style="white-space:nowrap;" id="repeatInput">]                       
+                    </div>
+                    <div id="repeatResult" >
+                        &nbsp;
+                    </div>
+                </div>
+            </div>
+            <div class="test">
+                <button id="test13" onclick="pluralClick()">
+                    Start Plural
+                </button>
+                <div class="textContainer">
+                    <div style="font-size: 26px; display: flex; align-items: center; text-align: center;">
+                        [<input style="white-space:nowrap;" id="pluralInput">]                       
+                    </div>
+                    <div id="pluralResult" >
+                        &nbsp;
+                    </div>
+                </div>
+            </div>
+            <div class="test">
+                <button id="test14" onclick="click2()">
+                    Start
+                </button>
+                <div class="textContainer">
+                    <div style="font-size: 26px; display: flex; align-items: center; text-align: center;">
+                        [<input style="white-space:nowrap;" id="input">]                       
+                    </div>
+                    <div id="result" >
+                        &nbsp;
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="index.js"></script>
+</html>
